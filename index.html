@@ -166,4 +166,3 @@ addEventListener("pointermove",e=>{mx=e.clientX;my=e.clientY});
 const cu=$("#cu");if(cu&&matchMedia("(pointer:fine)").matches&&!rm){let x=0,y=0,tx=0,ty=0;addEventListener("pointermove",e=>{tx=e.clientX;ty=e.clientY;cu.style.opacity=1;cu.classList.toggle("h",!!e.target.closest("a,button,.card,video,input,select,textarea"))});(function f(){x+=(tx-x)*.18;y+=(ty-y)*.18;cu.style.transform=`translate(${x-18}px,${y-18}px)`;requestAnimationFrame(f)})()}
 $("#hl").src=document.querySelector(".brand img").src;
 </script></body></html>
-
